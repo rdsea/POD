@@ -17,32 +17,31 @@ Notes:
 
 Date    | Lecture/Tutorial/Meetup  | Topics | Responsible
 --------|--------------|-------|---------
-06.01   |Lecture 1  | | **Vesa Hirvisalo**
-13.01  |Lecture 2  | | **Vesa Hirvisalo**
+13.01   |Lecture 1  | | **Vesa Hirvisalo**
 14.01 |No meeting | No meeting | |
-20.01  |Lecture 3  |  | **Vesa Hirvisalo**
-20.01  |   | **Release the first assignment**
+20.01  |Lecture 2  | | **Vesa Hirvisalo**
 21.01  | | |****
-27.01   |Lecture 4 | | **Vesa Hirvisalo**
+27.01  |Lecture 3  |  | **Vesa Hirvisalo**
+27.01  |   | **Release the first assignment**
 28.01  |   | | ****
-03.02  | No lecture | | **All**
+03.02   |Lecture 4 | | **Vesa Hirvisalo**
 04.02  | | | 
-05.02  |   |  **Due of the first assignment -13.00**
-10.02  | Lecture 5 | | 
-11.02  | |  | 
-15-19.02  | No lecture week  | Finalizing assignment 1 grading| **All**
+10.02  | No lecture | | 
+11.02  |  | | 
+12.02  |   |  **Due of the first assignment -13.00**
+17.02  | Lecture 5 | | 
+18.02  | |  | 
+22-28.02  | No lecture week  | Finalizing assignment 1 grading| **All**
 TBD  | **Room TBD** | **Assignment 1 Individual Grading Meeting**   | **All**
-24.02  |Lecture 6  | | **Vesa Hirvisalo**
-24.02  |   | **Release the 2nd assignment**
-25.02  || | ****
-03.03  |Lecture 7 || **Vesa Hirvisalo**
-04.03  | | | 
-10.03  ||  |
-12.03  |   | **Due the 2nd assignment**  |   |
-17.03  | | | **Vesa Hirvisalo**
-17.03  |   | ****
-18.03  | |  | ****
-15-19.03   | |  | **All**  |
-24.03 | |   | **All**
-25.03|  |   | **All**  |
-29.03-02.04 | | ||
+03.03  |Lecture 6  | | **Vesa Hirvisalo**
+03.03  |   | **Release the 2nd assignment**
+04.03  || | ****
+10.03  |Lecture 7 || **Vesa Hirvisalo**
+11.03  | | | 
+17.03  ||  |
+18.03  ||  |
+19.03  |   | **Due the 2nd assignment**  |   |
+25.03-31.03 | Easter week | | 
+01.04 | |  | **All**  |
+07.04 | |  | **All**
+14.04 | |  | **All**  |
