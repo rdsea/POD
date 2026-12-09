@@ -17,31 +17,29 @@ Notes:
 
 Date    | Lecture/Tutorial/Meetup  | Topics | Responsible
 --------|--------------|-------|---------
-13.01   |Lecture 1  | | **Vesa Hirvisalo**
-14.01 |No meeting | No meeting | |
-20.01  |Lecture 2  | | **Vesa Hirvisalo**
-21.01  | | |****
-27.01  |Lecture 3  |  | **Vesa Hirvisalo**
-27.01  |   | **Release the first assignment**
-28.01  |   | | ****
-03.02   |Lecture 4 | | **Vesa Hirvisalo**
-04.02  | | | 
-10.02  | No lecture | | 
-11.02  |  | | 
-12.02  |   |  **Due of the first assignment -13.00**
-17.02  | Lecture 5 | | 
-18.02  | |  | 
-22-28.02  | No lecture week  | Finalizing assignment 1 grading| **All**
-TBD  | **Room TBD** | **Assignment 1 Individual Grading Meeting**   | **All**
-03.03  |Lecture 6  | | **Vesa Hirvisalo**
-03.03  |   | **Release the 2nd assignment**
-04.03  || | ****
-10.03  |Lecture 7 || **Vesa Hirvisalo**
-11.03  | | | 
+13.01   |Lecture 1  | **Introduction to Data Platforms** | **Vesa Hirvisalo**
+14.01 | |  | |
+20.01  |Lecture 2  | **Data Platform Architecture Design**| **Vesa Hirvisalo**
+21.01  | | |
+27.01  |Lecture 3  | **Data Services** | **Vesa Hirvisalo**
+28.01  | Tutorial 1  | **Hands-on examples with Data Services**| 
+03.02   |Assignment| **Release the first assignment**| **Vesa Hirvisalo**
+04.02  | Tutorial 2| **Kafka for Data Ingestion**|
+10.02  | Lecture 4 | **Data Ingestion**| 
+11.02  | Tutorial 3 | **Data Ingestion with Apache Nifi**| 
+12.02  |  |  |
+17.02  |  | | 
+18.02  | Meet-up | **Assignment 1 support** | 
+19.02  |   | **Due the first assignment**  |   |
+24.02  | Lecture 5| **Workflows** | **Vesa Hirvisalo**
+25.02  | Tutorial 4| **Data Processing with Spark**| 
+03.03  | Assignment  | **Release the 2nd assignment**
+04.03  | Tutorial 5| **Data Processing examples with Airflow**|**** 
+10.03  |Lecture 6 |**Streaming**| **Vesa Hirvisalo**
+11.03  | Tutorial | **Streaming Processing with Apache Flink**| 
 17.03  ||  |
-18.03  ||  |
+18.03  | Meet-up| **Assignemt 2 support** |
 19.03  |   | **Due the 2nd assignment**  |   |
+24.03 | Lecture 7 | **Agentic data platforms** | **Vesa Hirvisalo**|
 25.03-31.03 | Easter week | | 
-01.04 | |  | **All**  |
-07.04 | |  | **All**
-14.04 | |  | **All**  |
+14.04 | Assignment| **Assignment review/exam** | **All**  |

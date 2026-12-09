@@ -62,3 +62,4 @@
   -  Ellen Friedman and Kostas Tzoumas, Introduction to Apache Flink, [Link](https://mapr.com/introduction-to-apache-flink/assets/introduction-to-apache-flink.pdf)
   -   Matei Zaharia, Tathagata Das, Haoyuan Li, Scott Shenker, and Ion Stoica. 2012. Discretized streams: an efficient and fault-tolerant model for stream processing on large clusters. In Proceedings of the 4th USENIX conference on Hot Topics in Cloud Ccomputing (HotCloud'12). USENIX Association, Berkeley, CA, USA, 10-10. [Link](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-259.pdf)
 * **GenAI/LLMs and Agentic Data Platforms**: [download PDF](pdfs/)
+  - Zhaoyan Sun, Jiayi Wang, Xinyang Zhao, Jiachi Wang, Guoliang Li, [Data Agent: A Holistic Architecture for Orchestrating Data+AI Ecosystems](https://arxiv.org/pdf/2507.01599), 2025 
