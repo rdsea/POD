@@ -2,7 +2,7 @@
 
 ## Open Datasets
 
-There are many open datasets that you can download for practicing activities in big data platforms. It is suggested that **you focus on a single domain and use the data to perform the work in the course**. The following datasets can be used for both batch and streaming analytics and used in different tasks (ingestion, processing, etc.)
+There are many open datasets that you can download for practicing activities in data platforms. It is suggested that **you focus on a single domain and use the data to perform the work in the course**. The following datasets can be used for both batch and streaming analytics and used in different tasks (ingestion, processing, etc.)
 
 * Healthcare/Pandemic
   - [COVID-19 dataset from Google](https://console.cloud.google.com/marketplace/details/bigquery-public-datasets/covid19-public-data-program)
@@ -55,5 +55,3 @@ There are many open datasets that you can download for practicing activities in 
 ## Your own datasets
 
 You can also propose your own dataset for your assignment but you must discuss with the lecturer first.
-
-

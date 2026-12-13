@@ -7,11 +7,11 @@ No. the course will be in contact teaching in the campus again. There will be no
 
 ### Number of accepted students
 
-The number of open slots for registration will be from **40-80**, dependent on how many teaching assistants (TA) we can have:
+The number of open slots for registration will be from **60-80**, dependent on how many teaching assistants (TA) we can have:
 
 * Unfortunately, hiring TAs is very difficult and out of the control of the responsible teacher. Therefore, the best way to ensure the quality is to limit the number of slots.
 
-So pls. watch out the registration and do the registration as early as possible. 
+So pls. watch out the registration and do the registration as early as possible.
 
 ### I have registered the course but my registration was rejected, why?
 
@@ -45,7 +45,7 @@ The course is for advanced master students: from the 2nd semester of the first y
 
 ### Is lecture/tutorial participation mandatory?
 
-No. We do not impose any lecture/tutorial participation rules. In principle, you can complete the course without lecture/tutorial participation. It is however important that you should join lectures and tutorials where we can have face-to-face discussions. At the moment, we do not plan to record lectures and tutorials. Note that you may be required to be in person to explain your assignments.
+**No**. We do not impose any lecture/tutorial participation rules. In principle, you can complete the course without lecture/tutorial participation. It is however important that you should join lectures and tutorials where we can have face-to-face discussions. At the moment, we do not plan to record lectures and tutorials. Note that you will be required to be in person to explain your assignments.
 
 ### Is the assignment/project independent work so that I dont have to team up with other students?
 
@@ -55,12 +55,12 @@ Also pay attention of [the severity of academic violations](violations.md)
 
 ### Can I complete the course successful without lecture/tutorial participation?
 
-No one knows except you. The course requires both theoretical and engineering understandings of big data platforms but also requires a lot of effort on design, implementation and testing of some key concepts in big data platforms. Lectures/tutorials guide your way but at the end you need to touch a lot of hands-on of real world systems. Having good exchanges and discussions with others can help you to speed up your study.
+No one knows except you. The course requires both theoretical and engineering understandings of big data platforms but also requires a lot of effort on design, implementation and testing of some key concepts in data platforms. Lectures/tutorials guide your way but at the end you need to touch a lot of hands-on of real world systems. Having good exchanges and discussions with others can help you to speed up your study.
 
 
-### I am a student from the business school, do I need to spend a lot of time to design and implement stuffs in big data platforms?
+### I am a student from the business school, do I need to spend a lot of time to design and implement stuffs in data platforms?
 
-Unfortunately, to understand big data platforms, we need to work on design, development, testing and operation aspects. While, business school students can focus more on utilizing big data platforms for running analytics, we require all students to understand big data platforms from a holistic view in this course.
+Unfortunately, to understand data platforms, we need to work on design, development, testing and operation aspects. While, business school students can focus more on utilizing data platforms for running analytics, we require all students to understand data platforms from a holistic view in this course.
 
 ### Can I learn the course without knowing cloud computing?
 
@@ -80,4 +80,4 @@ This course is an advanced one in the core computer science study thus key backg
 
 ### Can I use my own dataset (e.g. from my company) for exercises/assignments?
 
-Yes you can but you need to discuss with the teacher in charge  first.
+**Yes you can**, but you need to discuss with the teacher in charge  first.
