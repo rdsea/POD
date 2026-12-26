@@ -41,5 +41,5 @@ Date    | Lecture/Tutorial/Meetup  | Topics | Responsible
 18.03  | Meet-up| **Assignemt 2 support** |
 19.03  |   | **Due the 2nd assignment**  |   |
 24.03 | Lecture 7 | **Agentic data platforms** | **Vesa Hirvisalo**|
-25.03-31.03 | Easter week | | 
+25.03-31.03 | Spring break | no teaching/examinations | 
 14.04 | Assignment| **Assignment review/exam** | **All**  |
